@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Dataset (downloaded by torchvision)
+data/
+
+# Saved model weights
+*.pt

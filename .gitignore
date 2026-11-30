@@ -5,3 +5,4 @@ run
 .zig-cache/
 zig-out/
 target/
+__pycache__
